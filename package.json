@@ -1,0 +1,20 @@
+{
+  "name": "airplane-roguelike-game",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "一个基于 Phaser 3 的飞机大战肉鸽游戏",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": ["phaser", "game", "roguelike", "airplane"],
+  "author": "",
+  "license": "MIT"
+}
